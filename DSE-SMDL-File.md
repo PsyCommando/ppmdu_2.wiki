@@ -1,0 +1,1 @@
+Info on the SMD/SMDL file format.

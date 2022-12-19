@@ -1,0 +1,1 @@
+Info on the SWD/SWDL file format.
